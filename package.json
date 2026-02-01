@@ -1,0 +1,34 @@
+{
+  "name": "moltworker-deploy-skill",
+  "version": "1.0.0",
+  "description": "Deploy OpenClaw (Moltbot) to Cloudflare Workers with minimal input",
+  "author": "Harish Narayanappa <n.harish22@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanaraya/moltworker-deploy-skill"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "moltbot",
+    "openclaw",
+    "clawdbot",
+    "ai-assistant",
+    "serverless",
+    "deployment",
+    "skill"
+  ],
+  "main": "scripts/deploy.sh",
+  "bin": {
+    "moltworker-deploy": "./scripts/deploy.sh"
+  },
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "scripts/"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
